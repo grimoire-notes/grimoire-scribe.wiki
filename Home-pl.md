@@ -1,73 +1,72 @@
-[English](../english/Importing.md) | [日本語](../japanese/Importing-ja.md) | **Polski**
+[English](Home) | [日本語](Home-ja) | **Polski**
 
-# Importowanie szablonów, zdjęć i PDF-ów
+# Grimoire
 
-## Szablony
+**Notatnik do pisania odręcznego dla Kindla Scribe z jailbreakiem.** Papier w linie, w kropki,
+w kratkę i w układzie Cornella, nuty oraz tabulaturę gitarową lub basową możesz dowolnie łączyć
+i nakładać; do tego dziewięć piór dostrojonych do nacisku i pochylenia rysika Scribe, foldery
+oraz trzy proste sposoby przeniesienia stron na komputer w formacie PDF lub PNG. Wszystko zostaje
+na Kindle w otwartych plikach: bez konta, chmury i śledzenia.
 
-Skopiuj zdjęcia PNG lub JPG do `grimoire/templates/` przez USB, gdy Grimoire jest zamknięty
-(pionowo, 3:4, 1860 x 2480 jest najlepsze; jasne linie na białym tle najlepiej wychodzą na e-ink).
-W notatniku **Papier > Więcej układów...** je pokazuje; **Nowy notatnik** ma ten sam przycisk.
+Wygląda jak zamek z dawnej gry konsolowej: pikselowe tytuły w stylu blackletter, pikselowa
+czcionka, ramy z rzeźbionego kamienia i ostrołuki (prosty styl **Classic** włączysz jednym
+dotknięciem w Ustawieniach).
 
-Szablon jest gotowy do wyboru, gdy jego kafelek pokaże zdjęcie (Grimoire najpierw sprawdza każdy nowy
-plik w tle). Każdy notatnik zachowuje własną kopię używanego szablonu.
+Wolne oprogramowanie na licencji GPL-3.0. Projekt niezależny: nie jest powiązany z Amazonem
+ani przez Amazon firmowany.
 
-## Zdjęcia jako papier
+## Czy zadziała na moim Kindle?
 
-Skopiuj zdjęcia JPG lub PNG do `grimoire/photos` przez USB. W notatniku otwórz **Papier** i wybierz
-**Zdjęcia...**: zdjęcie staje się papierem strony, dopasowane do strony i obrócone pionowo tak, jak
-zrobił je telefon, a ty piszesz po nim jak po każdej stronie (Cofnij przywraca stary papier). Dla
-własnej strony najpierw dodaj nową stronę w Stronach.
+Potrzebujesz **Kindle Scribe** z jailbreakiem, który uruchamia skryplety (pliki `.sh` uruchamiane
+dotknięciem w Bibliotece). Wszystkie obecne jailbreaki dla Scribe (Vera, SpiderCat, WinterBreak,
+Sanctuary) to obsługują; jak wykonać jailbreak, przeczytasz na
+[kindlemodding.org](https://kindlemodding.org). W przypadku starszego jailbreaka bez skrypletów
+Grimoire możesz otworzyć przez KOReader (patrz tabela).
 
-## Strony, które już masz
+| Kindle | Stan |
+|---|---|
+| Kindle Scribe (2024, 2. generacja), firmware 5.17–5.20.1 | **Działa.** Używany codziennie na 5.20.1.0.2; działa też na 5.20.1 (Vera) |
+| Kindle Scribe (2022, 1. generacja), firmware 5.16.3 lub nowszy | **Działa.** Używany codziennie na 5.20.1.0.2; działa też na 5.20.1 (Vera). Jeśli ekran jest do góry nogami, zobacz Rozwiązywanie problemów. |
+| Kindle Scribe (2022) z firmwarem starszym niż 5.16.3 | Powinien działać, ale dla tych starszych jailbreaków nie ma jeszcze launchera w Bibliotece. Z KOReaderem powinien otwierać się z Tools > Grimoire po ręcznym skopiowaniu wtyczki (zobacz Czy działa w KOReaderze?). |
+| Kindle Scribe 3 i Scribe Colorsoft (2025) | **Nietestowane.** Nie ma jeszcze publicznego jailbreaka. Grimoire zna już ich większy ekran (1986x2648): notatniki zachowują rozmiar strony między nimi a starszymi modelami Scribe (zobacz Przenoszenie między wersjami). Na kolorowym ekranie Colorsoft, po każdym szybkim odświeżeniu, Grimoire czeka, aż sterownik je odczyta; wyjątkiem jest tusz samego pióra (pisanie nigdy nie czeka), więc przyciski nie powinny wyglądać na prążkowane. |
+| Paperwhite, Oasis, Basic i inne Kindle bez rysika | Nieprzydatny: bez rysika nie da się pisać. |
 
-Umieść folder ze zdjęciami stron (PNG lub JPG, jedno na stronę, na przykład PDF wyeksportowany jako
-zdjęcia przez `pdftoppm -gray -png -r 200 file.pdf page`) w `grimoire/import/<Name>/` i uruchom
-Grimoire: staje się notatnikiem `<Name>`, a folder przenosi się do `grimoire/import/done/`.
+Najnowszy firmware to 5.20.1 (stan na październik 2026). Przed aktualizacją sprawdź, czy twój
+jailbreak go przetrwa; większość osób blokuje aktualizacje OTA.
 
-## PDF-y
+## Dokumentacja
 
-Skopiuj PDF (planer, książkę) do `grimoire/import/` przez USB albo przez SSH, gdy Grimoire działa, i
-otwórz Bibliotekę: powiadomienie na dole mówi, jak daleko jest import („Importowanie: strona 37 z
-412”), a notatnik się pojawia. Jego strony to strony PDF-u, w kolorze tam, gdzie PDF ma kolor
-(Scribe pokazuje je na szaro). PDF włożony do folderu w tym miejscu trafia do folderu Biblioteki o
-tej nazwie, a PDF przenosi się do `import/done/`.
+| Strona | Czego dotyczy |
+|---|---|
+| [Instalacja](Install-pl) | Wymagania, archiwum ZIP wydania, KPM, aktualizacja i odinstalowanie |
+| [Korzystanie z Grimoire](Using-Grimoire-pl) | Biblioteka, papier, pióra, pasek narzędzi, Indeks, odnośniki, Podgląd na żywo, Wi-Fi, uśpienie i kod dostępu |
+| [Czcionki i język](Fonts-and-Language-pl) | Angielski, hiszpański, japoński i polski, czcionki Classic oraz własne czcionki |
+| [Importowanie](Importing-pl) | Szablony, zdjęcia, PDF-y i strony, które już masz |
+| [Przenoszenie stron z Kindla](Exporting-pl) | Udostępnianie przez Wi-Fi, Efekty, PDF-y przez USB i SSH |
+| [KOReader](KOReader-pl) | Otwieranie Grimoire z KOReadera, robienie notatek w książkach i opcjonalna wtyczka |
+| [Skróty](Shortcuts-pl) | Klawiatury i kontrolery oraz `shortcuts.ini` |
+| [Rozwiązywanie problemów](Troubleshooting-pl) | Znane problemy, typowe poprawki i przenoszenie między wersjami |
+| [Prywatność](Privacy-pl) | Co zostaje na Kindle i co ujawnia Udostępnianie |
+| [Współtworzenie](Contributing-pl) | Błędy, propozycje funkcji, pull requesty, korzystanie z LLM i wiki |
+| [Budowanie ze źródeł](Building-from-Source-pl) | Zestawy narzędzi, cele make i testy |
+| [Tłumaczenie](Translating-pl) | Ulepszanie hiszpańskiego, japońskiego i polskiego oraz dodawanie nowego języka |
 
-Do 2000 stron i 512 MB; dłuższy lub większy PDF albo PDF z hasłem jest odrzucany z komunikatem, a ten
-sam PDF po raz drugi mówi „PDF już zaimportowany.”. Strona, której nie da się odczytać, staje się
-pustą stroną, a koniec o tym mówi („Nie udało się odczytać niektórych stron.”); PDF bez żadnej
-czytelnej strony nie jest importowany. PDF, który zawiedzie, czeka, aż go wymienisz (trzy próby);
-ten, który zastał pełną pamięć, rusza, gdy zrobi się miejsce.
+## Wspieraj Grimoire
 
-**Otwórz tę książkę** w KOReaderze przekazuje swój PDF do tego samego importu (zobacz
-[KOReader](KOReader-pl)) i nadal sam rysuje DjVu oraz komiksy.
+Grimoire jest darmowy, otwartoźródłowy i tworzony przez jedną osobę z dużą starannością. Jeśli
+zasłużył na miejsce w twoim notatniku, możesz wesprzeć jego rozwój na Ko-fi:
 
-## Plik w dowolnym miejscu na Kindle
+<a href="https://ko-fi.com/B0B7EF4TJ"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Wesprzyj Grimoire na Ko-fi" height="36"></a>
 
-**Biblioteka > Nowy > Z pliku...** otwiera Pliki z tytułem „Importuj PDF lub zdjęcia”:
+Opinie i propozycje funkcji są mile widziane również w zgłoszeniach.
 
-- **Importuj** (`grimoire/import`, z informacją, co robi każdy plik: Oczekuje, „Importowanie:
-  strona 40 z 365”, Zaimportowano oraz wiersz Sprawdź ponownie)
-- **Dokumenty**
-- **Pobrane**
-- **Cała pamięć** (notatniki, PDF-y i kosz Grimoire nigdy nie są listowane)
+## Licencja
 
-Dotknięcie folderu go otwiera; dotknięcie PDF-u otwiera jego kartę („14,2 MB, 30 paź” oraz Importuj
-jako notatnik albo Otwórz jego notatnik, gdy notatnik już zawiera tę książkę; „ma notatki” pokazuje
-się w jego wierszu), a drugie dotknięcie go importuje.
+Grimoire to wolne oprogramowanie: GPL-3.0-or-later (zobacz `LICENSE`), ta sama licencja co
+[FBInk](https://github.com/NiLuJe/FBInk) autorstwa NiLuJe, którego Grimoire używa do sterowania
+ekranem e-ink. Wiele z tego, co Grimoire wie o Kindle, pochodzi z [KOReader](https://koreader.rocks)
+i [kindlemodding.org](https://kindlemodding.org).
 
-Notatnik zrobiony z PDF-u pamięta swój plik, więc karta takiego PDF-u oferuje Importuj jako notatnik
-obok Otwórz jego notatnik: dokładnie ten sam plik mówi „PDF już zaimportowany.”, a inny plik, który
-tylko wygląda jak ta książka według klucza KOReadera (na przykład edytowana kopia), staje się własnym
-notatnikiem. Folder zdjęć importuje się z jego karty `...` (albo przytrzymania palca). Notatnik
-bierze nazwę pliku, chyba że najpierw wpisałeś ją w arkuszu Nowy notatnik, i trafia do folderu z tego
-arkusza.
-
-Plik zostaje dokładnie tam, gdzie był: Grimoire tylko czyta poza własnymi folderami i nigdy nie
-podąża za odnośnikiem (plik wybrany w samym imporcie trafia do `import/done/` jak ten wrzucony tam
-bezpośrednio). Plik wybrany, gdy import z wcześniejszego uruchomienia jeszcze trwa, jest importowany
-po jego zakończeniu.
-
-## Zgumowany tusz znika z plików
-
-Gdy notatnik się zamyka, całkowicie zgumowany tusz jest usuwany z plików jego stron w tle.
-Pociągnięcie zgumowane tylko częściowo pozostaje w pliku w całości.
+Kindle i Kindle Scribe są znakami towarowymi Amazon.com, Inc. lub jego spółek zależnych. Grimoire
+jest niezależnym projektem i nie jest powiązany z Amazonem ani przez Amazon firmowany czy
+wspierany.

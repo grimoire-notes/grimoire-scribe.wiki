@@ -1,4 +1,4 @@
-**English** | [日本語](Building-from-Source-ja)
+**English** | [日本語](Building-from-Source-ja) | [Polski](Building-from-Source-pl)
 
 # Building from Source
 

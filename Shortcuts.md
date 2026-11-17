@@ -1,4 +1,4 @@
-**English** | [日本語](Shortcuts-ja)
+**English** | [日本語](Shortcuts-ja) | [Polski](Shortcuts-pl)
 
 # Keyboard and Controller Shortcuts
 

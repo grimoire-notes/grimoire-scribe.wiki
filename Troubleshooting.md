@@ -1,4 +1,4 @@
-**English** | [日本語](Troubleshooting-ja)
+**English** | [日本語](Troubleshooting-ja) | [Polski](Troubleshooting-pl)
 
 # Troubleshooting
 

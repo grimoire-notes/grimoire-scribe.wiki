@@ -1,4 +1,4 @@
-**English** | [日本語](Privacy-ja)
+**English** | [日本語](Privacy-ja) | [Polski](Privacy-pl)
 
 # Privacy
 

@@ -1,4 +1,4 @@
-**English** | [日本語](Importing-ja)
+**English** | [日本語](Importing-ja) | [Polski](Importing-pl)
 
 # Importing Templates, Pictures and PDFs
 
