@@ -1,4 +1,4 @@
-**English** | [日本語](Using-Grimoire-ja)
+**English** | [日本語](../japanese/Using-Grimoire-ja.md) | [Polski](../polish/Using-Grimoire-pl.md)
 
 # Using Grimoire
 
