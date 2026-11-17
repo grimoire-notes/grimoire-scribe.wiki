@@ -1,4 +1,4 @@
-**English** | [日本語](Install-ja)
+**English** | [日本語](../japanese/Install-ja.md) | [Polski](../polish/Install-pl.md)
 
 # Install
 
