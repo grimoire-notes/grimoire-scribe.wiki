@@ -8,3 +8,5 @@
 <p align="center">
   Welcome too the Grimoire Wiki!
 </p>
+
+**New here?** Start with the [Getting Started!](Getting-Started)
