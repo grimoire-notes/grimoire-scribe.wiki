@@ -1,4 +1,4 @@
-Welcome too the Grimoire Wiki!
+Welcome to the Grimoire Wiki!
 
 <h1 align="center">
   <picture>
