@@ -5,8 +5,6 @@
   </picture>
 </h1>
 
-<p align="center">
-  Welcome too the Grimoire Wiki!
-</p>
+# Welcome too the Grimoire Wiki!
 
 **New here?** Start with the [Getting Started!](Getting-Started)
