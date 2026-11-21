@@ -53,3 +53,5 @@ Find your Jailbreak using this [Helpful Wizard](https://kindlemodding.org/jailbr
 <img width="320" alt="Screenshot_20261120_203016" src="https://github.com/user-attachments/assets/c199f370-e672-4863-9531-f436750ea12d" />
 
 <img width="320" alt="Screenshot_20261120_203251" src="https://github.com/user-attachments/assets/3f0fabd4-58ef-471f-a8e0-c8ae695f22d1" />
+
+There you go! You created your first notebook!
