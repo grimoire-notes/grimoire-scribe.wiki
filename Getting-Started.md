@@ -1,5 +1,5 @@
 # Getting Started with Grimoire!
-### First, Compatibility
+### 1. Compatibility
 You need to have one of the Supported Kindles using the chart below
 
 | Kindle | Status |
@@ -12,7 +12,7 @@ You need to have one of the Supported Kindles using the chart below
 
 ---
 
-### Second, Jailbreaking your Kindle
+### 2. Jailbreaking your Kindle
 _You may skip if you have a already jailbroken kindle_
 
 You must have a Jailbroken Kindle
@@ -21,13 +21,20 @@ Find your Jailbreak using this [Helpful Wizard](https://kindlemodding.org/jailbr
 
 ---
 
-### Third, Installing Grimoire
-Get the newest [Release](https://github.com/ganten1998/grimoire-scribe/releases/latest) .zip from the link.
+### 3. Installing Grimoire
+
+- Get the newest [Release](https://github.com/ganten1998/grimoire-scribe/releases/latest) .zip from the link.
 
 <img width="305" alt="Screenshot_20261120_182836" src="https://github.com/user-attachments/assets/f9145709-6eaf-4cc6-ae40-4c4b92dd0057" />
 
-*Your file may be a newer version then this one, Always click on Grimoire-<version>.zip*
+*Your file may be a newer version then this one, Always click on Grimoire-... .zip*
 
-From the downloads folder (or where your browser downloaded the file) unzip the compressed file that was downloaded and put it in your Downloads.
+- From the downloads folder (or where your browser downloaded the file) unzip the compressed file that was downloaded and put it in your Downloads.
 
 <img width="495" height="332" alt="Screenshot_20261120_183501" src="https://github.com/user-attachments/assets/73093639-975e-4d82-bfa8-843efa0d1329" />
+
+- Connect the Kindle to your computer
+
+*If you are on a Mac use OpenMTP: https://openmtp.ganeshrvel.com*
+
+- Copy BOTH files from the "documents" folder into the Kindle's "documents" folder
