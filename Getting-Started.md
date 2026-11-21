@@ -21,7 +21,7 @@ Find your Jailbreak using this [Helpful Wizard](https://kindlemodding.org/jailbr
 
 ---
 
-### Installing Grimoire
+### 3. Installing Grimoire
 
 1. Download the newest [Release](https://github.com/ganten1998/grimoire-scribe/releases/latest) `.zip`.
 
@@ -43,3 +43,13 @@ Find your Jailbreak using this [Helpful Wizard](https://kindlemodding.org/jailbr
    ![The two files inside the Grimoire documents folder](https://github.com/user-attachments/assets/18e84d80-8b4b-4030-8712-00dd7ecf06c2)
 
 5. Eject. Tap "Grimoire" in your Library (it can take a minute to appear).
+
+### 4. Getting used to the UI
+1. Creating your first Notebook
+
+  - To create a Notebook, Click on the `New` button at the top
+  - You can rename by clicking the Rename button
+
+<img width="320" alt="Screenshot_20261120_203016" src="https://github.com/user-attachments/assets/c199f370-e672-4863-9531-f436750ea12d" />
+
+<img width="320" alt="Screenshot_20261120_203251" src="https://github.com/user-attachments/assets/3f0fabd4-58ef-471f-a8e0-c8ae695f22d1" />
