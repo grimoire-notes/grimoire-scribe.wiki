@@ -21,20 +21,25 @@ Find your Jailbreak using this [Helpful Wizard](https://kindlemodding.org/jailbr
 
 ---
 
-### 3. Installing Grimoire
+### Installing Grimoire
 
-- Get the newest [Release](https://github.com/ganten1998/grimoire-scribe/releases/latest) .zip from the link.
+1. Download the newest [Release](https://github.com/ganten1998/grimoire-scribe/releases/latest) `.zip`.
 
-<img width="305" alt="Screenshot_20261120_182836" src="https://github.com/user-attachments/assets/f9145709-6eaf-4cc6-ae40-4c4b92dd0057" />
+   ![Release page showing the Grimoire zip to download](https://github.com/user-attachments/assets/f9145709-6eaf-4cc6-ae40-4c4b92dd0057)
 
-*Your file may be a newer version then this one, Always click on Grimoire-... .zip*
+   Your file may be newer than the screenshot. Always choose the `Grimoire-... .zip` asset.
 
-- From the downloads folder (or where your browser downloaded the file) unzip the compressed file that was downloaded and put it in your Downloads.
+2. Unzip the downloaded file. For example, unzip it into your `Downloads` folder.
 
-<img width="495" height="332" alt="Screenshot_20261120_183501" src="https://github.com/user-attachments/assets/73093639-975e-4d82-bfa8-843efa0d1329" />
+   ![Unzipped Grimoire folder](https://github.com/user-attachments/assets/73093639-975e-4d82-bfa8-843efa0d1329)
 
-- Connect the Kindle to your computer
+3. Connect the Kindle to your computer.
 
-*If you are on a Mac use OpenMTP: https://openmtp.ganeshrvel.com*
+> [!NOTE]
+> On macOS, use [OpenMTP](https://openmtp.ganeshrvel.com) if not showing up under Finder
 
-- Copy BOTH files from the "documents" folder into the Kindle's "documents" folder
+4. Copy **both files** from the unzipped `documents` folder into the Kindle’s `documents` folder.
+
+   ![The two files inside the Grimoire documents folder](https://github.com/user-attachments/assets/18e84d80-8b4b-4030-8712-00dd7ecf06c2)
+
+5. Eject. Tap "Grimoire" in your Library (it can take a minute to appear).
